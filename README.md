@@ -7,7 +7,7 @@
 Building LLM applications, tool-using agents, and the backend systems behind them.
 
 [![GitHub](https://img.shields.io/badge/GitHub-kken314-181717?style=flat-square&logo=github)](https://github.com/kken314)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/jirayut-watvisoot-8558853a6)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jirayut-watvisoot-8558853a6)
 [![Email](https://img.shields.io/badge/Email-jwatvisoot%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jwatvisoot@gmail.com)
 ![Location](https://img.shields.io/badge/Bangkok%2C%20Thailand-Chulalongkorn%20University-DE5C8E?style=flat-square)
 
