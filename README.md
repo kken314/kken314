@@ -83,7 +83,7 @@ B.Eng. in Computer Engineering · 2nd-Year Undergraduate · Expected Graduation:
 Open to **AI Engineering**, **Machine Learning**, and **Software / Backend Engineering** internship opportunities and collaborations.
 
 - **GitHub:** [github.com/kken314](https://github.com/kken314)
-- **LinkedIn:** [linkedin.com/in/your-linkedin-handle](https://linkedin.com/in/jirayut-watvisoot-8558853a6)
+- **LinkedIn:** [linkedin.com/in/jirayut-watvisoot-8558853a6](https://linkedin.com/in/jirayut-watvisoot-8558853a6)
 - **Email:** [jwatvisoot@gmail.com](mailto:jwatvisoot@gmail.com)
 
 ---
